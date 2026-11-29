@@ -52,12 +52,12 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
         // Middle
         KC_TAB, KC_V, KC_C, KC_N, KC_T, KC_G, KC_DELETE,
 
-        ST_SLASH, KC_QUOT, KC_A, KC_E, KC_I, KC_J, KC_QUES,
+        ST_SLASH, KC_QUOT, KC_A, KC_E, KC_I, KC_J, ST_MINUS,
 
         // Lower
         MO(_QWERTY), KC_S, KC_P, KC_L, KC_D, KC_B,
 
-        KC_DOT, KC_U, KC_O, KC_Y, KC_COMMA, ST_MINUS,
+        KC_DOT, KC_U, KC_O, KC_Y, KC_COMMA, KC_QUES,
 
         // Base
         TO(_QWERTY), KC_X, KC_F, MO(_NUM), LM(_LMOD, MOD_LSFT), KC_ESCAPE,
@@ -83,12 +83,12 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
         // Middle
         _______, _______, KC_LGUI, KC_LALT, KC_LCTL, _______, _______,
 
-        KC_ASTR, _______, _______, _______, _______, _______, KC_EXLM,
+        KC_ASTR, _______, _______, _______, _______, _______, KC_PLUS,
 
         // Lower
         _______, _______, KC_LPRN, KC_RPRN, KC_DLR, KC_SPACE,
 
-        KC_COLN, _______, _______, _______, ST_SCLN, KC_PLUS,
+        KC_COLN, _______, _______, _______, ST_SCLN, KC_EXLM,
 
         // Base
         XXXXXXX, _______, _______, _______, _______, _______,
@@ -109,17 +109,17 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
         // Upper
         _______, _______, _______, _______, _______, _______, _______,
 
-        ST_BSLS, KC_TILD, KC_LCBR, KC_RCBR, ST_EQUAL, ST_LBRC, ST_RBRC,
+        ST_BSLS, KC_TILD, _______, _______, ST_EQUAL, ST_LBRC, ST_RBRC,
 
         // Middle
         _______, _______, _______, _______, _______, _______, _______,
 
-        KC_ASTR, _______, KC_RCTL, KC_RALT, KC_RGUI, _______, KC_EXLM,
+        KC_ASTR, _______, KC_RCTL, KC_RALT, KC_RGUI, _______, KC_PLUS,
 
         // Lower
         _______, _______, _______, _______, _______, _______,
 
-        KC_COLN, _______, _______, _______, ST_SCLN, KC_PLUS,
+        KC_COLN, KC_LPRN, KC_SPACE, KC_RPRN, ST_SCLN, KC_EXLM,
 
         // Base
         XXXXXXX, _______, _______, _______, _______, _______,
@@ -611,11 +611,11 @@ const uint8_t PROGMEM ledmap[][RGB_MATRIX_LED_COUNT][3] = {
 
                CL_OFF,  CL_SYMBOL, CL_BASE,   CL_SYMBOL, CL_SYMBOL,
 
-               CL_OFF,  CL_SYMBOL, CL_MOD,    CL_BASE,   CL_SYMBOL,
+               CL_OFF,  CL_SYMBOL, CL_MOD,    CL_SYMBOL, CL_SYMBOL,
 
                CL_OFF,  CL_SYMBOL, CL_MOD,    CL_BASE,   CL_FN,
 
-               CL_OFF,  CL_SYMBOL, CL_MOD,    CL_BASE,   CL_CLEAR,
+               CL_OFF,  CL_SYMBOL, CL_MOD,    CL_SYMBOL, CL_CLEAR,
 
                CL_OFF,  CL_SYMBOL, CL_SYMBOL, CL_SYMBOL,
 
