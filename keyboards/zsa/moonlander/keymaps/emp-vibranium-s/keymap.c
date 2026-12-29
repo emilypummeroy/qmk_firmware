@@ -48,7 +48,7 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
         // Upper
         KC_Q, KC_Z, KC_W, KC_H, KC_M, KC_K, KC_BACKSPACE,
 
-        KC_GRAVE, KC_UNDS, KC_QUES, KC_QUOT, ST_EQUAL, KC_LBRC, KC_RBRC,
+        KC_GRAVE, KC_AT, KC_QUES, KC_QUOT, ST_EQUAL, KC_LBRC, KC_RBRC,
 
         // Middle
         KC_TAB, KC_V, KC_C, KC_N, KC_T, KC_G, KC_DELETE,
@@ -63,7 +63,7 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
         // Base
         TO(_QWERTY), KC_X, KC_F, MO(_NUM), LM(_LMOD, MOD_LSFT), KC_ESCAPE,
 
-        RCTL(KC_BSPC), LM(_RMOD, MOD_RSFT), MO(_FN), KC_J, KC_AT, CW_TOGG,
+        RCTL(KC_BSPC), LM(_RMOD, MOD_RSFT), MO(_FN), KC_J, KC_UNDS, CW_TOGG,
 
         // Thumb
         KC_R, KC_ENTER, XXXXXXX,
@@ -77,9 +77,9 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
         _______, KC_RPRN, KC_AT, KC_QUES, KC_TILDE, KC_HASH, _______,
 
         // Upper
-        _______, KC_DLR, KC_PIPE, KC_AMPR, KC_CIRC, _______, _______,
+        _______, KC_DLR, KC_CIRC, KC_AMPR, KC_PIPE, KC_PERC, _______,
 
-        _______, KC_UNDS, KC_EXLM, _______, ST_EQUAL, _______, _______,
+        _______, ST_BSLS, KC_EXLM, _______, ST_EQUAL, _______, _______,
 
         // Middle
         _______, _______, KC_LGUI, KC_LALT, KC_LCTL, _______, _______,
@@ -87,14 +87,14 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
         KC_ASTR, KC_PLUS, _______, _______, _______, KC_LABK, KC_RABK,
 
         // Lower
-        _______, _______, KC_PERC, _______, _______, _______,
+        _______, _______, _______, _______, _______, _______,
 
         KC_COLN, _______, _______, _______, ST_SCLN, _______,
 
         // Base
         XXXXXXX, _______, _______, _______, _______, _______,
 
-        _______, _______, _______, _______, ST_BSLS, _______,
+        _______, _______, _______, _______, _______, _______,
 
         // Thumb
         _______, _______, _______,
@@ -125,7 +125,7 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
         // Base
         XXXXXXX, _______, _______, _______, _______, _______,
 
-        _______, _______, _______, _______, ST_BSLS, _______,
+        _______, _______, _______, _______, _______, _______,
 
         // Thumb
         _______, _______, _______,
@@ -139,24 +139,24 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
         _______, KC_RPRN, KC_AT, KC_QUES, KC_TILDE, KC_HASH, _______,
 
         // Upper
-        _______, KC_CIRC, KC_PERC, KC_EXLM, KC_QUES, _______, _______,
+        _______, KC_DLR, KC_CIRC, KC_AMPR, KC_PIPE, KC_PERC, _______,
 
-        TO(_NUMPAD), KC_EQUAL, KC_7, KC_8, KC_9, _______, _______,
+        KC_ASTR, KC_PLUS, KC_7, KC_8, KC_9, _______, _______,
 
         // Middle
-        _______, _______, MT(MOD_LGUI, KC_LEFT), MT(MOD_LALT, KC_UP), MT(MOD_LCTL, KC_DOWN), KC_RIGHT, _______,
+        _______, _______, KC_LGUI, KC_LALT, KC_LCTL, _______, _______,
 
-        _______, _______, KC_4, KC_5, KC_6, KC_ASTR, _______,
+        _______, _______, KC_4, KC_5, KC_6, _______, _______,
 
         // Lower
-        _______, _______, KC_LPRN, KC_RPRN, KC_DLR, KC_SPACE,
+        _______, _______, KC_LEFT, KC_UP, KC_DOWN, KC_RIGHT,
 
-        _______, KC_1, KC_2, KC_3, _______, _______,
+        KC_COLN, KC_1, KC_2, KC_3, _______, _______,
 
         // Base
         TO(0), _______, TO(_FN), TO(0), _______, _______,
 
-        KC_BSPC, KC_0, KC_DOT, KC_COMMA, _______, TO(0),
+        KC_BSPC, KC_0, KC_EQUAL, KC_DOT, _______, TO(0),
 
         // Thumb
         TO(_NUMPAD), _______, _______,
@@ -170,27 +170,27 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
         _______, KC_RPRN, KC_AT, KC_QUES, KC_TILDE, KC_HASH, _______,
 
         // Upper
-        _______, KC_CIRC, KC_PERC, KC_EXLM, KC_QUES, _______, _______,
+        _______, KC_DLR, KC_CIRC, KC_AMPR, KC_PIPE, KC_PERC, _______,
 
-        KC_NUM, KC_KP_EQUAL, KC_KP_7, KC_KP_8, KC_KP_9, _______, _______,
+        KC_KP_ASTERISK, KC_KP_PLUS, KC_KP_7, KC_KP_8, KC_KP_9, _______, _______,
 
         // Middle
-        _______, _______, MT(MOD_LGUI, KC_LEFT), MT(MOD_LALT, KC_UP), MT(MOD_LCTL, KC_DOWN), KC_RIGHT, _______,
+        _______, _______, KC_LGUI, KC_LALT, KC_LCTL, KC_NUM, _______,
 
-        _______, KC_KP_MINUS, KC_KP_4, KC_KP_5, KC_KP_6, KC_KP_ASTERISK, _______,
+        KC_KP_SLASH, KC_KP_MINUS, KC_KP_4, KC_KP_5, KC_KP_6, _______, _______,
 
         // Lower
-        _______, _______, KC_LPRN, KC_RPRN, KC_DLR, KC_SPACE,
+        _______, _______, KC_LEFT, KC_UP, KC_DOWN, KC_RIGHT,
 
-        _______, KC_KP_1, KC_KP_2, KC_KP_3, KC_KP_SLASH, KC_KP_PLUS,
+        KC_COLN, KC_KP_1, KC_KP_2, KC_KP_3, _______, _______,
 
         // Base
         TO(0), _______, TO(_FN), TO(0), _______, _______,
 
-        KC_BSPC, KC_KP_0, KC_KP_DOT, KC_COMMA, _______, TO(0),
+        KC_BSPC, KC_KP_0, KC_KP_EQUAL, KC_KP_DOT, _______, TO(0),
 
         // Thumb
-        TO(_NUM), KC_KP_COMMA, _______,
+        TO(_NUM), _______, _______,
 
         _______, KC_KP_ENTER, _______),
 
@@ -512,18 +512,20 @@ void keyboard_post_init_user(void) {
     rgb_matrix_enable();
 }
 
+// Colours are HSV, all 0-255 -- not 360 for hue.
 #define CL_BASE {93, 255, 194}
 #define CL_NUM {28, 255, 193}
 #define CL_SYMBOL {118, 255, 166}
 #define CL_NUMPAD {63, 255, 193}
 #define CL_FN {203, 196, 165}
+#define CL_ARROW {155, 164, 200}
 #define CL_FIRMWARE {8, 235, 250}
 #define CL_QWERTY {130, 198, 157}
 #define CL_MOD {80, 255, 204}
 #define CL_OFF {0, 0, 0}
 #define CL_CLEAR {67, 180, 255}
 #define CL_MEDIA {102, 255, 143}
-#define CL_QFN {237, 234, 175}
+#define CL_QFN {237, 207, 175}
 
 #define CL_TAP_HOLD {128, 242, 161}
 
@@ -565,13 +567,13 @@ const uint8_t PROGMEM ledmap[][RGB_MATRIX_LED_COUNT][3] = {
 
                CL_OFF,  CL_SYMBOL, CL_OFF,    CL_OFF,    CL_OFF,
 
-               CL_OFF,  CL_SYMBOL, CL_MOD,    CL_SYMBOL, CL_OFF,
+               CL_OFF,  CL_SYMBOL, CL_MOD,    CL_OFF,    CL_OFF,
 
                CL_OFF,  CL_SYMBOL, CL_MOD,    CL_OFF,    CL_OFF,
 
                CL_OFF,  CL_SYMBOL, CL_MOD,    CL_OFF,    CL_CLEAR,
 
-               CL_OFF,  CL_OFF,    CL_OFF,    CL_OFF,
+               CL_OFF,  CL_SYMBOL, CL_OFF,    CL_OFF,
 
                CL_MOD,  CL_OFF,    CL_OFF,
 
@@ -625,69 +627,69 @@ const uint8_t PROGMEM ledmap[][RGB_MATRIX_LED_COUNT][3] = {
 
                CL_BASE, CL_BASE, CL_MOD,  CL_BASE},
 
-    [_NUM] = {CL_NUM,    CL_BASE,   CL_BASE,     CL_QWERTY, CL_BASE,
+    [_NUM] = {CL_NUM,    CL_BASE,   CL_BASE,   CL_QWERTY, CL_BASE,
 
-              CL_NUM,    CL_NUM,    CL_BASE,     CL_BASE,   CL_BASE,
+              CL_OFF,    CL_SYMBOL, CL_OFF,    CL_OFF,    CL_OFF,
 
-              CL_NUM,    CL_NUM,    CL_TAP_HOLD, CL_NUM,    CL_FN,
+              CL_OFF,    CL_SYMBOL, CL_MOD,    CL_ARROW,  CL_FN,
 
-              CL_NUM,    CL_NUM,    CL_TAP_HOLD, CL_NUM,    CL_CLEAR,
+              CL_OFF,    CL_SYMBOL, CL_MOD,    CL_ARROW,  CL_CLEAR,
 
-              CL_NUM,    CL_NUM,    CL_TAP_HOLD, CL_NUM,    CL_MOD,
+              CL_OFF,    CL_SYMBOL, CL_MOD,    CL_ARROW,  CL_MOD,
 
-              CL_NUM,    CL_BASE,   CL_NUM,      CL_NUM,
+              CL_OFF,    CL_SYMBOL, CL_OFF,    CL_ARROW,
 
-              CL_NUM,    CL_BASE,   CL_BASE,
+              CL_NUM,    CL_OFF,    CL_OFF,
 
-              CL_NUMPAD, CL_BASE,   CL_NUM,      CL_BASE,
+              CL_NUMPAD, CL_BASE,   CL_NUM,    CL_BASE,
 
-              CL_NUM,    CL_SYMBOL, CL_SYMBOL,   CL_SYMBOL, CL_BASE,
+              CL_NUM,    CL_SYMBOL, CL_SYMBOL, CL_SYMBOL, CL_BASE,
 
-              CL_NUM,    CL_SYMBOL, CL_NUM,      CL_SYMBOL, CL_SYMBOL,
+              CL_OFF,    CL_SYMBOL, CL_SYMBOL, CL_SYMBOL, CL_SYMBOL,
 
-              CL_NUM,    CL_NUM,    CL_NUM,      CL_NUM,    CL_NUM,
+              CL_OFF,    CL_NUM,    CL_NUM,    CL_NUM,    CL_NUM,
 
-              CL_NUM,    CL_NUM,    CL_NUM,      CL_NUM,    CL_NUM,
+              CL_OFF,    CL_NUM,    CL_NUM,    CL_NUM,    CL_NUM,
 
-              CL_NUM,    CL_NUM,    CL_NUM,      CL_NUM,    CL_NUM,
+              CL_OFF,    CL_NUM,    CL_NUM,    CL_NUM,    CL_NUM,
 
-              CL_NUM,    CL_NUM,    CL_SYMBOL,   CL_SYMBOL,
+              CL_OFF,    CL_SYMBOL, CL_SYMBOL, CL_SYMBOL,
 
-              CL_NUM,    CL_OFF,    CL_MOD,
+              CL_NUM,    CL_SYMBOL, CL_SYMBOL,
 
-              CL_BASE,   CL_BASE,   CL_NUM,      CL_NUM},
+              CL_BASE,   CL_BASE,   CL_NUM,    CL_NUM},
 
-    [_NUMPAD] = {CL_NUMPAD, CL_BASE,   CL_BASE,     CL_QWERTY, CL_BASE,
+    [_NUMPAD] = {CL_NUMPAD, CL_BASE,   CL_BASE,   CL_QWERTY, CL_BASE,
 
-                 CL_NUMPAD, CL_NUMPAD, CL_BASE,     CL_BASE,   CL_BASE,
+                 CL_OFF,    CL_SYMBOL, CL_OFF,    CL_OFF,    CL_OFF,
 
-                 CL_NUMPAD, CL_NUMPAD, CL_TAP_HOLD, CL_NUMPAD, CL_FN,
+                 CL_OFF,    CL_SYMBOL, CL_MOD,    CL_ARROW,  CL_FN,
 
-                 CL_NUMPAD, CL_NUMPAD, CL_TAP_HOLD, CL_NUMPAD, CL_BASE,
+                 CL_OFF,    CL_SYMBOL, CL_MOD,    CL_ARROW,  CL_CLEAR,
 
-                 CL_NUMPAD, CL_NUMPAD, CL_TAP_HOLD, CL_NUMPAD, CL_MOD,
+                 CL_OFF,    CL_SYMBOL, CL_MOD,    CL_ARROW,  CL_MOD,
 
-                 CL_NUMPAD, CL_BASE,   CL_NUMPAD,   CL_NUMPAD,
+                 CL_OFF,    CL_SYMBOL, CL_NUMPAD, CL_ARROW,
 
-                 CL_NUMPAD, CL_BASE,   CL_BASE,
+                 CL_NUMPAD, CL_OFF,    CL_OFF,
 
-                 CL_NUM,    CL_NUMPAD, CL_NUMPAD,   CL_BASE,
+                 CL_NUM,    CL_BASE,   CL_NUMPAD, CL_BASE,
 
-                 CL_NUMPAD, CL_SYMBOL, CL_SYMBOL,   CL_NUMPAD, CL_BASE,
+                 CL_NUMPAD, CL_SYMBOL, CL_SYMBOL, CL_SYMBOL, CL_BASE,
 
-                 CL_NUMPAD, CL_SYMBOL, CL_NUMPAD,   CL_NUMPAD, CL_SYMBOL,
+                 CL_OFF,    CL_SYMBOL, CL_SYMBOL, CL_SYMBOL, CL_SYMBOL,
 
-                 CL_NUMPAD, CL_NUMPAD, CL_NUMPAD,   CL_NUMPAD, CL_NUMPAD,
+                 CL_OFF,    CL_NUMPAD, CL_NUMPAD, CL_NUMPAD, CL_NUMPAD,
 
-                 CL_NUMPAD, CL_NUMPAD, CL_NUMPAD,   CL_NUMPAD, CL_NUMPAD,
+                 CL_OFF,    CL_NUMPAD, CL_NUMPAD, CL_NUMPAD, CL_NUMPAD,
 
-                 CL_NUMPAD, CL_NUMPAD, CL_NUMPAD,   CL_NUMPAD, CL_NUMPAD,
+                 CL_OFF,    CL_NUMPAD, CL_NUMPAD, CL_NUMPAD, CL_NUMPAD,
 
-                 CL_NUMPAD, CL_NUMPAD, CL_NUMPAD,   CL_SYMBOL,
+                 CL_OFF,    CL_SYMBOL, CL_SYMBOL, CL_SYMBOL,
 
-                 CL_NUMPAD, CL_OFF,    CL_MOD,
+                 CL_NUMPAD, CL_SYMBOL, CL_SYMBOL,
 
-                 CL_BASE,   CL_NUMPAD, CL_NUMPAD,   CL_NUMPAD},
+                 CL_BASE,   CL_BASE,   CL_NUMPAD, CL_NUMPAD},
 
     [_FN] = {CL_FN,  CL_OFF,   CL_OFF,      CL_OFF,   CL_BASE,
 
@@ -709,13 +711,13 @@ const uint8_t PROGMEM ledmap[][RGB_MATRIX_LED_COUNT][3] = {
 
              CL_FN,  CL_MEDIA, CL_FN,       CL_FN,    CL_FN,
 
-             CL_FN,  CL_MEDIA, CL_FN,       CL_FN,    CL_OFF,
+             CL_FN,  CL_MEDIA, CL_ARROW,    CL_ARROW, CL_OFF,
 
-             CL_FN,  CL_MEDIA, CL_FN,       CL_FN,    CL_CLEAR,
+             CL_FN,  CL_MEDIA, CL_ARROW,    CL_ARROW, CL_CLEAR,
 
-             CL_FN,  CL_MEDIA, CL_FN,       CL_FN,    CL_MOD,
+             CL_FN,  CL_MEDIA, CL_ARROW,    CL_ARROW, CL_MOD,
 
-             CL_FN,  CL_FN,    CL_FN,       CL_FN,
+             CL_FN,  CL_FN,    CL_ARROW,    CL_ARROW,
 
              CL_FN,  CL_FN,    CL_FN,
 
@@ -757,13 +759,13 @@ const uint8_t PROGMEM ledmap[][RGB_MATRIX_LED_COUNT][3] = {
 
               CL_QFN, CL_QFN,          CL_QFN,          CL_QFN,          CL_MOD,
 
-              CL_QFN, CL_QFN,          CL_QFN,          CL_QFN,          CL_MOD,
+              CL_QFN, CL_QFN,          CL_ARROW,        CL_ARROW,        CL_MOD,
 
-              CL_QFN, CL_QFN,          CL_QFN,          CL_QFN,          CL_MOD,
+              CL_QFN, CL_QFN,          CL_ARROW,        CL_ARROW,        CL_MOD,
 
-              CL_QFN, CL_QFN,          CL_QFN,          CL_QFN,          CL_MOD,
+              CL_QFN, CL_QFN,          CL_ARROW,        CL_ARROW,        CL_MOD,
 
-              CL_QFN, CL_QFN,          CL_QFN,          CL_QFN,
+              CL_QFN, CL_QFN,          CL_ARROW,        CL_ARROW,
 
               CL_QFN, CL_QFN,          CL_QFN,
 
