@@ -48,7 +48,7 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
         // Upper
         KC_Q, KC_Z, KC_W, KC_H, KC_M, KC_K, KC_BACKSPACE,
 
-        KC_GRAVE, KC_AT, KC_QUES, KC_QUOT, ST_EQUAL, KC_LBRC, KC_RBRC,
+        KC_GRAVE, KC_AT, KC_QUOT, KC_QUES, ST_EQUAL, KC_LBRC, KC_RBRC,
 
         // Middle
         KC_TAB, KC_V, KC_C, KC_N, KC_T, KC_G, KC_DELETE,
@@ -72,14 +72,14 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
 
     [_LMOD] = LAYOUT_moonlander(
         // Top
-        _______, KC_PERC, KC_AMPR, KC_PIPE, KC_EXLM, KC_LPRN, _______,
+        _______, _______, _______, _______, _______, _______, _______,
 
-        _______, KC_RPRN, KC_AT, KC_QUES, KC_TILDE, KC_HASH, _______,
+        _______, _______, _______, _______, _______, _______, _______,
 
         // Upper
         _______, KC_DLR, KC_CIRC, KC_AMPR, KC_PIPE, KC_PERC, _______,
 
-        _______, ST_BSLS, KC_EXLM, _______, ST_EQUAL, _______, _______,
+        _______, ST_BSLS, _______, KC_EXLM, ST_EQUAL, _______, _______,
 
         // Middle
         _______, _______, KC_LGUI, KC_LALT, KC_LCTL, _______, _______,
@@ -103,14 +103,14 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
 
     [_RMOD] = LAYOUT_moonlander(
         // Top
-        _______, KC_PERC, KC_AMPR, KC_PIPE, KC_EXLM, KC_LPRN, _______,
+        _______, _______, _______, _______, _______, _______, _______,
 
-        _______, KC_RPRN, KC_AT, KC_QUES, KC_TILDE, KC_HASH, _______,
+        _______, _______, _______, _______, _______, _______, _______,
 
         // Upper
         _______, _______, _______, _______, _______, _______, _______,
 
-        _______, ST_BSLS, KC_EXLM, _______, ST_EQUAL, _______, _______,
+        _______, ST_BSLS, _______, KC_EXLM, ST_EQUAL, _______, _______,
 
         // Middle
         _______, _______, _______, _______, _______, _______, _______,
@@ -134,9 +134,9 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
 
     [_NUM] = LAYOUT_moonlander(
         // Top
-        _______, KC_PERC, KC_AMPR, KC_PIPE, KC_EXLM, KC_LPRN, _______,
+        _______, _______, _______, _______, _______, _______, _______,
 
-        _______, KC_RPRN, KC_AT, KC_QUES, KC_TILDE, KC_HASH, _______,
+        _______, _______, _______, _______, _______, _______, _______,
 
         // Upper
         _______, KC_DLR, KC_CIRC, KC_AMPR, KC_PIPE, KC_PERC, _______,
@@ -165,9 +165,9 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
 
     [_NUMPAD] = LAYOUT_moonlander(
         // Top
-        _______, KC_PERC, KC_AMPR, KC_PIPE, KC_EXLM, KC_LPRN, _______,
+        _______, _______, _______, _______, _______, _______, _______,
 
-        _______, KC_RPRN, KC_AT, KC_QUES, KC_TILDE, KC_HASH, _______,
+        _______, _______, _______, _______, _______, _______, _______,
 
         // Upper
         _______, KC_DLR, KC_CIRC, KC_AMPR, KC_PIPE, KC_PERC, _______,
